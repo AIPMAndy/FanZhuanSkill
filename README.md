@@ -38,6 +38,8 @@
 
 ### 安装
 
+#### Claude Code 用户
+
 1. 确保你已安装 [Claude Code](https://claude.ai/code)
 
 2. 下载 Skill 文件：
@@ -47,12 +49,27 @@ curl -o ~/.claude/skills/fanzhuan.md https://raw.githubusercontent.com/AIPMAndy/
 
 或手动下载 `fanzhuan.md` 并放到 `~/.claude/skills/` 目录
 
+#### Codex 用户
+
+1. 确保你已安装 [Codex](https://github.com/familyboat/codex)
+
+2. 下载 `.clinerules` 文件：
+```bash
+curl -o ~/.codex/.clinerules-fanzhuan https://raw.githubusercontent.com/AIPMAndy/FanZhuanSkill/main/fanzhuan.clinerules
+```
+
+或手动下载 `fanzhuan.clinerules` 并放到 `~/.codex/` 目录（重命名为 `.clinerules-fanzhuan`）
+
 ### 使用
 
-在 Claude Code 中调用：
-
+**Claude Code**：
 ```bash
 /fanzhuan
+```
+
+**Codex**：
+```bash
+codex --rules fanzhuan "给我写一个关于加班的搞笑段子"
 ```
 
 然后告诉它你想创作什么主题的内容！
