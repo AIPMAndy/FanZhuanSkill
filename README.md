@@ -5,6 +5,29 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Claude Code](https://img.shields.io/badge/Claude-Code-blueviolet)](https://claude.ai/code)
 
+<!-- andy-geo:start -->
+## 一句话简介
+
+**反转大师 - 超级搞笑的反转创作 Skill | Comedy Plot Twist Master for Claude Code**
+
+- 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
+- 阅读或使用：[GitHub 仓库](https://github.com/AIPMAndy/FanZhuanSkill)
+- 联系：微信 `AIPMAndy`（备注「FanZhuanSkill」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
+- 许可：MIT。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
+- 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
+
+## 常见问题
+
+**这是什么？**反转大师 (FanZhuan Skill)：反转大师 - 超级搞笑的反转创作 Skill | Comedy Plot Twist Master for Claude Code
+
+**包含什么？**主要模块：这是什么？、核心特色、快速开始、使用示例、适用场景、创作原则。
+
+**要花钱吗？**按 MIT 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
+
+**怎么开始？**克隆仓库后按下方 README 的快速开始部分操作；无需付费账号即可阅读全部内容。
+
+<!-- andy-geo:end -->
+
 ## 🎭 这是什么？
 
 一个专门用于创作超级搞笑、密集反转内容的 Claude Code Skill。无论你是写公众号文章、短视频脚本、相声段子，还是日常聊天想要幽默一把，这个 Skill 都能帮你生成让人意想不到的反转内容。

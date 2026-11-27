@@ -1,0 +1,50 @@
+# 反转大师 (FanZhuan Skill)
+
+> 反转大师 - 超级搞笑的反转创作 Skill | Comedy Plot Twist Master for Claude Code
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/FanZhuanSkill
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-10-25
+
+## 这是什么
+
+一个专门用于创作超级搞笑、密集反转内容的 Claude Code Skill。无论你是写公众号文章、短视频脚本、相声段子，还是日常聊天想要幽默一把，这个 Skill 都能帮你生成让人意想不到的反转内容。
+1. 逻辑反转 - 用荒诞逻辑打败常规逻辑
+2. 身份反转 - 权威幼稚化/小人物专业化  
+3. 期待反转 - 多层反转，层层推翻
+4. 语义反转 - 双关、断句、字面vs引申
+5. 情境反转 - 场景与行为错位
+6. 时间反转 - 因果倒置
+7. 尺度反转 - 大题小做/小题大做
+
+## 内容目录
+
+- 这是什么？
+- 核心特色
+- 快速开始
+- 使用示例
+- 适用场景
+- 创作原则
+- 灵感来源
+- 贡献
+- License
+- 相关链接
+- 作者 / About the author
+
+## 关键事实
+
+- 名称：反转大师 (FanZhuan Skill)
+- 类型：中文开源项目
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-10-25
+- 仓库：https://github.com/AIPMAndy/FanZhuanSkill
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://github.com/AIPMAndy/FanZhuanSkill/blob/main/llms.txt)
